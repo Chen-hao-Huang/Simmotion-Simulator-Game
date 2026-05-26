@@ -1,0 +1,6 @@
+{
+  "name": "Simmotion - Survivor Challenge",
+  "description": "An individual immunity trial game based on Survivor's Simmotion challenge. Run up and down a rope ladder to catch and return steel balls rolling inside a spiral helix track. Build a steady rhythm to win immunity!",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
